@@ -1,0 +1,2 @@
+# graft local cache (prompts, usage data)
+graft/.cache/
